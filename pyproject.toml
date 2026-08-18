@@ -1,0 +1,9 @@
+[project]
+name = "offline-proctoring"
+version = "0.1.0"
+description = "Streamlit frontend for an offline AI proctoring review system"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.33",
+]
+
